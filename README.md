@@ -4,23 +4,6 @@
 
 Whether you're building algo-trading systems, researching AI applications in finance, or simply looking for reliable data sources for Asian markets — this list has you covered.
 
----
-
-## 🌟 Featured
-
-<div align="center">
-
-**[TalkStock](https://talkstock.ai)** — AI-powered stock screener for Asian markets.
-Query stocks in natural language across TW, JP, CN & US markets.
-
-「用一句話篩選全亞洲股票」
-
-[Try it →](https://talkstock.ai)
-
-</div>
-
----
-
 ## Contents
 
 - [Market Data & APIs](#market-data--apis)
@@ -28,6 +11,7 @@ Query stocks in natural language across TW, JP, CN & US markets.
   - [Japan (TSE/JPX)](#japan-tsejpx)
   - [China (SSE/SZSE)](#china-sseszse)
   - [Multi-Market](#multi-market)
+- [Featured](#featured)
 - [AI & NLP for Finance](#ai--nlp-for-finance)
   - [Models & Frameworks](#models--frameworks)
   - [Research Papers](#research-papers)
@@ -56,7 +40,7 @@ Query stocks in natural language across TW, JP, CN & US markets.
 ### Japan (TSE/JPX)
 
 - [J-Quants API](https://jpx-jquants.com/en) - Official JPX data service providing historical prices and financial statements via API (free tier available). (日本取引所グループ)
-- [jquants-api-client-python](https://github.com/J-Quants/jquants-api-client-python) - Official Python client for J-Quants API, returns data as pandas DataFrames.
+- [jquants-api-client-python](https://github.com/J-Quants/jquants-api-client-python) - Official Python client for J-Quants API, returns data as Pandas DataFrames.
 - [edinet-tools](https://github.com/matthelmer/edinet-tools) - Python SDK for EDINET: search 11,000+ Japanese companies and parse XBRL filings. (EDINET 金融庁電子開示)
 - [xbrr](https://github.com/chakki-works/xbrr) - eXtensible Business Report Reader for parsing EDINET annual reports and XBRL data.
 - [awesome-japan-finance-data](https://github.com/ajtgjmdjp/awesome-japan-finance-data) - Curated list of open data sources, APIs, and Python libraries for Japanese financial data.
@@ -74,8 +58,14 @@ Query stocks in natural language across TW, JP, CN & US markets.
 - [yfinance](https://github.com/ranaroussi/yfinance) - Download market data from Yahoo Finance API; supports global markets, no API key needed.
 - [Alpha Vantage](https://www.alphavantage.co/) - Free JSON APIs for real-time and historical stock data with 50+ technical indicators.
 - [EODHD](https://github.com/EodHistoricalData/EODHD-APIs-Python-Financial-Library) - Python library for EOD Historical Data API covering 150,000+ tickers across global exchanges.
-- [pandas-datareader](https://github.com/pydata/pandas-datareader) - Extract data from various Internet sources (Stooq, FRED, etc.) into pandas DataFrames.
+- [pandas-datareader](https://github.com/pydata/pandas-datareader) - Extract data from various Internet sources (Stooq, FRED, etc.) into Pandas DataFrames.
 - [Polygon.io](https://polygon.io/) - Financial data infrastructure with WebSocket streaming and minute-level stock data.
+
+---
+
+## Featured
+
+- [TalkStock](https://talkstock.ai) - AI-powered natural language stock screener for Asian markets. Query stocks in plain language across TW, JP, CN & US markets with 130+ technical indicators. (用一句話篩選全亞洲股票)
 
 ---
 
@@ -87,7 +77,6 @@ Query stocks in natural language across TW, JP, CN & US markets.
 - [FinRL](https://github.com/AI4Finance-Foundation/FinRL) - First open-source framework for financial reinforcement learning with market environments and agents.
 - [FinBERT](https://github.com/ProsusAI/finBERT) - Pre-trained BERT model specialized for financial sentiment analysis.
 - [FinNLP](https://github.com/AI4Finance-Foundation/FinNLP) - Democratizes internet-scale financial data; provides pipelines for LLM training in finance.
-- [TalkStock](https://talkstock.ai) - AI-powered natural language stock screener supporting TW, JP, CN & US markets with 130+ technical indicators.
 
 ### Research Papers
 
@@ -158,14 +147,6 @@ Query stocks in natural language across TW, JP, CN & US markets.
 - [awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) - Curated list of libraries for systematic/algorithmic trading.
 - [pytrade.org](https://github.com/PFund-Software-Ltd/pytrade.org) - Curated list of Python libraries and resources for algorithmic trading.
 
----
-
 ## Contributing
 
 Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md) first.
-
-## License
-
-[![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
-
-To the extent possible under law, the author has waived all copyright and related or neighboring rights to this work.
