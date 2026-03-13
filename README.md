@@ -4,6 +4,8 @@
 
 Whether you're building algo-trading systems, researching AI applications in finance, or simply looking for reliable data sources for Asian markets — this list has you covered.
 
+**[日本語版はこちら](README.ja.md)**
+
 ## Contents
 
 - [Market Data & APIs](#market-data--apis)
