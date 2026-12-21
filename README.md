@@ -62,6 +62,7 @@ Whether you're building algo-trading systems, researching AI applications in fin
 - [EODHD](https://github.com/EodHistoricalData/EODHD-APIs-Python-Financial-Library) - Python library for EOD Historical Data API covering 150,000+ tickers across global exchanges.
 - [pandas-datareader](https://github.com/pydata/pandas-datareader) - Extract data from various Internet sources (Stooq, FRED, etc.) into Pandas DataFrames.
 - [Polygon.io](https://polygon.io/) - Financial data infrastructure with WebSocket streaming and minute-level stock data.
+- [AI K-Stock Data](https://aikstockdata.com) - Free remote MCP server for Korean stocks (KOSPI/KOSDAQ/KONEX closes, DART disclosures, earnings); no API key needed.
 
 ---
 
